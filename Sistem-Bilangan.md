@@ -56,3 +56,52 @@ Bilangan heksadesimal terdiri dari 10 angka (0-9) dan 6 huruf (A-F) sebagai bagi
 | 2 | 2FD38<sub>16</sub> | ((2 x 16<sup>4</sup>) + (15 x 16<sup>3</sup>) + (13 x 16<sup>2</sup>) + (3 x 16<sup>1</sup>) + (8 x 16<sup>0</sup>))<sub>10</sub> |
 | 3 | 2FD38<sub>16</sub> | (131072 + 61440 + 3328 + 48 + 8)<sub>10</sub> |
 | 4 | 2FD38<sub>16</sub> | 195896<sub>10</sub> |
+
+# Sistem Kode Bilangan
+
+Sistem ini merupakan modifikasi dari sistem yang sudah anda dan bertujuan untuk menyempurnakan komputasi pada sistem yang diimplementasikan. Contoh dari sistem kode bilangan yang telah dimodifikasi adalah sebagai berikut:
+
+1. BCD (Binary Coded Decimal) Code
+2. Excess-3 Code
+3. Gray Code
+
+1. BCD (Binary Coded Decimal) Code
+
+BCD adalah proses pengubahan kode atau konversi bilangan desimal ke bilangan biner yang ekuivalen. Bentuk enkoding ini merepresentasikan bilangan desimal ke dalam bentuk bit atau biner. Proses enkoding dapat menghasilkan 4-bit atau 8-bit biner, namun biasanya 4 bit biner lebih sering digunakan karena lebih simpel dan tidak memakan ruang. BCD ini sering digunakan pada display digital.
+
+BCD sering ditulis juga sebagai 8421 code, karena merepresentasikan bobot dari bit-bit BCD. BCD memiliki truth table sebagai berikut
+
+| Desimal | BCD |
+| ------- | ------- |
+| 0 | 0000 | 
+| 1 | 0001 | 
+| 2 | 0010 |
+| 3 | 0011 | 
+| 4 | 0100 | 
+| 5 | 0101 |
+| 6 | 0110 | 
+| 7 | 0111 | 
+| 8 | 1000 |
+| 9 | 1001 | 
+
+Contoh perhitungan
+
+```
+Konversi 69420₁₀
+
+6->0110
+9->1001
+4->0100
+2->0010
+0->0000
+BCD = 0110 1001 0100 0010 0000
+```
+
+2. Excess-3 Code
+
+
+
+3. Gray Code
+
+
+
