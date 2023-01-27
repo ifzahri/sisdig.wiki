@@ -65,7 +65,7 @@ Sistem ini merupakan modifikasi dari sistem yang sudah anda dan bertujuan untuk 
 2. Excess-3 Code
 3. Gray Code
 
-1. BCD (Binary Coded Decimal) Code
+## BCD (Binary Coded Decimal) Code
 
 BCD adalah proses pengubahan kode atau konversi bilangan desimal ke bilangan biner yang ekuivalen. Bentuk enkoding ini merepresentasikan bilangan desimal ke dalam bentuk bit atau biner. Proses enkoding dapat menghasilkan 4-bit atau 8-bit biner, namun biasanya 4 bit biner lebih sering digunakan karena lebih simpel dan tidak memakan ruang. BCD ini sering digunakan pada display digital.
 
@@ -97,11 +97,51 @@ Konversi 69420₁₀
 BCD = 0110 1001 0100 0010 0000
 ```
 
-2. Excess-3 Code
+## Excess-3 Code
 
+Excess-3 Code (XS-3) adalah sebuah varian dari BCD yang menggunakan tipe khusus pada sistem penomorannya. Excess-3 code didapatkan dengan menambahan 3 pada setiap digit desimal, lalu diubah penulisannya ke dalam bentuk biner 4-bit. Excess-3 code juga bisa ditambahkan apabila angka tersebut sudah dalam bentuk biner 4-bit, dengan menambahkan 0011. Contoh perhitungan dan truth table dari Excess-3 bisa dilihat dibawah.
+
+| Desimal | BCD | Excess-3 |
+| ------- | ------- | ------- |
+| 0 | 0000 | 0011 (0000+0011) |
+| 1 | 0001 | 0100 (0001+0011) |
+| 2 | 0010 | 0101 (0010+0011) |
+| 3 | 0011 | 0110 (0011+0011) |
+| 4 | 0100 | 0111 (0100+0011) |
+| 5 | 0101 | 1000 (0101+0011) |
+| 6 | 0110 | 1001 (0110+0011) |
+| 7 | 0111 | 1010 (0111+0011) |
+| 8 | 1000 | 1011 (1000+0011) |
+| 9 | 1001 | 1100 (1001+0011) |
 
 
 3. Gray Code
+Gray Code, diambil dari penemunya Frank Gray, merupakan sebuah sistem bilangan yang dikenal juga dengan nama reflected binary code. Kode ini disebut reflected atau ter-refleksikan karena setiap dua nilai biner memiliki nilai yang berbeda hanya satu bit. Gray code digunakan untuk mencegah ambiguitas dan error dalam membaca bit-bit biner. Algoritma dari Gray code ini ialah nilai n/2 pertama dibandingkan dengan nilai n/2 yang terakhir secara terbalik, n yang dimaksud adalah banyak bit Gray code (n-bit Gray code)
 
+![Diagram](https://www.tutorialspoint.com/assets/questions/media/18156/43_1.jpg)
 
+![Diagram](https://static.javatpoint.com/tutorial/digital-electronics/images/gray-code2.png)
+
+Berikut adalah truth table dari 1-bit Gray code hingga 4-bit Gray code
+
+![image](https://user-images.githubusercontent.com/59218445/215066400-3875c591-4708-41f6-ab27-0b81bce36904.png)
+
+| Desimal | BCD | Gray |
+| ------- | ------- | ------- |
+| 0 | 0000 | 0000 |
+| 1 | 0001 | 0001 |
+| 2 | 0010 | 0011 |
+| 3 | 0011 | 0010 |
+| 4 | 0100 | 0110 |
+| 5 | 0101 | 0111 |
+| 6 | 0110 | 0101 |
+| 7 | 0111 | 0100 |
+| 8 | 1000 | 1100 |
+| 9 | 1001 | 1101 |
+| 10 | 1010 | 1111 |
+| 11 | 1011 | 1110 |
+| 12 | 1100 | 1010 |
+| 13 | 1101 | 1011 |
+| 14 | 1110 | 1001 |
+| 15 | 1111 | 1000 |
 
