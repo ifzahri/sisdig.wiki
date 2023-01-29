@@ -2,22 +2,24 @@
 
 Aljabar boolean adalah aljabar yang berhubungan dengan variabel biner dan operasi logik, dimana aljabar boolean adalah sistem matematika yang terbentuk dari 3 operator logika berupa "negasi", Logika "AND" dan "OR". Aljabar Boolean adalah operasi matematika yang berguna dalam menganalisis gerbang dan sirkuit digital, dengan menggunakan "Hukum Boolean" ini maka akan dapat mengurangi atau menyederhanakan ekspresi Boolean yang kompleks dengan maksud untuk mengurangi jumlah gerbang logika yang diperlukan. 
 
-## Sifat & Aturan
+## Sifat & aturan
 
 
 
-### Sifat Komutatif
+### Sifat komutatif
 
 Sifat komutatif pada boolean dua variabel ialah `A+B = B+A` untuk penambahan dan `A.B = B.A` untuk pengalian.
 
-### Sifat Asosiatif
+### Sifat asosiatif
 
 Sifat asosiatif pada boolean dua variabel ialah `A+(B+C) = (A+B)+C` untuk penambahan dan `A(BC) = (AB)C` untuk pengalian.
 
 
-### Sifat Distributif
+### Sifat distributif
 
-Sifat distributif pada boolean dua variabel ialah `A(B + C) = AB + AC` untuk penambahan .
+Sifat distributif pada boolean dua variabel ialah `A(B + C) = AB + AC` untuk penambahan.
+
+### Aturan lainnya
 Selain itu, terdapat beberapa aturan dasar yang patut dipahami pada materi ini. Aturn-aturan ini biasa digunakan untuk memanipulasi aljabar boolean.
 | No. | Aturan |
 | --- | --- |
@@ -34,13 +36,16 @@ Selain itu, terdapat beberapa aturan dasar yang patut dipahami pada materi ini. 
 | 11. | A+A'B = A+B |
 | 12. | (A+B)(A+C) = A+BC |
 
-### Aturan Lainnya
-
-
-## Function/Expression
-## Teori De Morgan
-
 # Gerbang Logika
-## 
+## Macam-macam gerbang logika
+
+### AND
+### OR
+### NOT
+### NAND
+### NOR
+### XOR
+### XNOR
+
 ## 
 ## 
