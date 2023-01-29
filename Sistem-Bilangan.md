@@ -115,7 +115,8 @@ Excess-3 Code (XS-3) adalah sebuah varian dari BCD yang menggunakan tipe khusus 
 | 9 | 1001 | 1100 (1001+0011) |
 
 
-3. Gray Code
+## Gray Code
+
 Gray Code, diambil dari penemunya Frank Gray, merupakan sebuah sistem bilangan yang dikenal juga dengan nama reflected binary code. Kode ini disebut reflected atau ter-refleksikan karena setiap dua nilai biner memiliki nilai yang berbeda hanya satu bit. Gray code digunakan untuk mencegah ambiguitas dan error dalam membaca bit-bit biner. Algoritma dari Gray code ini ialah nilai n/2 pertama dibandingkan dengan nilai n/2 yang terakhir secara terbalik, n yang dimaksud adalah banyak bit Gray code (n-bit Gray code)
 
 ![Diagram](https://www.tutorialspoint.com/assets/questions/media/18156/43_1.jpg)
