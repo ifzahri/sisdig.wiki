@@ -4,6 +4,8 @@ Aljabar boolean adalah aljabar yang berhubungan dengan variabel biner dan operas
 
 ## Sifat & aturan
 
+![image](https://user-images.githubusercontent.com/59218445/216821329-53af93d8-ad20-472d-a216-17afd0e2b46e.png)
+
 
 
 ### Sifat komutatif
@@ -13,7 +15,6 @@ Sifat komutatif pada boolean dua variabel ialah `A+B = B+A` untuk penambahan dan
 ### Sifat asosiatif
 
 Sifat asosiatif pada boolean dua variabel ialah `A+(B+C) = (A+B)+C` untuk penambahan dan `A(BC) = (AB)C` untuk pengalian.
-
 
 ### Sifat distributif
 
@@ -40,12 +41,33 @@ Selain itu, terdapat beberapa aturan dasar yang patut dipahami pada materi ini. 
 ## Macam-macam gerbang logika
 
 ### AND
+
+![image](https://user-images.githubusercontent.com/59218445/216821081-960d4032-fb06-413e-bf30-3f726b7d30f0.png)
+
 ### OR
+
+![image](https://user-images.githubusercontent.com/59218445/216821106-17fc9917-a950-44a6-943d-f97b536b5c2e.png)
+
 ### NOT
+
+![image](https://user-images.githubusercontent.com/59218445/216821118-3c23fea4-72bf-49a0-9b42-6831ae3ccc39.png)
+
 ### NAND
+
+![image](https://user-images.githubusercontent.com/59218445/216821141-0ab8b633-382e-41c0-a386-a16f4ce00d72.png)
+
 ### NOR
+
+![image](https://user-images.githubusercontent.com/59218445/216821164-a87dbac9-82b1-44f1-89a3-1ee31cb50042.png)
+
 ### XOR
+
+![image](https://user-images.githubusercontent.com/59218445/216821181-b04fdb01-2846-46d5-b9c0-aac19e02adcc.png)
+
 ### XNOR
+
+![image](https://user-images.githubusercontent.com/59218445/216821199-29a51f76-960a-4e36-bd62-eb080bfade71.png)
+
 
 ## 
 ## 
