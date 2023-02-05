@@ -37,7 +37,55 @@ Selain itu, terdapat beberapa aturan dasar yang patut dipahami pada materi ini. 
 | 11. | A+A'B = A+B |
 | 12. | (A+B)(A+C) = A+BC |
 
+* **Annulment Law** 
+"A term AND‘ed with a “0” equals 0 or OR‘ed with a “1” will equal 1"
+
+  * A.0=0 ; Variabel A di-AND dengan 0 akan selalu 0
+
+  * A+1=1 ; Variabel A di-OR dengan 1 akan selalu 1
+
+* **Identity Law** 
+"A term OR‘ed with a “0” or AND‘ed with a “1” will always equal that term"
+  
+  * A+0=A ; Variabel A di-OR dengan 0 akan selalu sama dengan variabel
+
+  * A.1=A ; Variabel A di-AND dengan 1 akan selalu sama dengan variabel
+
+* **Idempotent Law** 
+"An input that is AND‘ed or OR´ed with itself is equal to that input"
+
+  * A+A=A ; Variabel A di-OR dengan dirinya sendiri akan selalu sama dengan variabel
+
+  * A.A=A ; Variabel A di-AND dengan dirinya sendiri akan selalu sama dengan variabel
+
+* **Complement Law** 
+"A term AND‘ed with its complement equals “0” and a term OR´ed with 
+its complement equals “1”"
+
+  * A.Ā=0 ; Variable A di-AND dengan komplemennya akan selalu sama dengan 0
+
+  * A+Ā=1 ; Variable A di-OR dengan komplemennya akan selalu sama dengan 1
+
+* **Double Negation Law **
+"A term that is inverted twice is equal to the original term"
+
+  * Ā=A ; Dua komplemen dari sebuah variabel akan selalu sama dengan variabel itu sendiri
+
+* **Teori de Morgan**
+
+  * Secara singkat, teori de Morgan berisi sebagai berikut
+
+![image](https://user-images.githubusercontent.com/59218445/216825670-67422996-34a4-4caa-9219-bd0351f59d1a.png)
+![image](https://user-images.githubusercontent.com/59218445/216825681-f59a2684-5a6e-4d91-9184-2e880587a84e.png)
+
 # Gerbang Logika
+
+Gerbang logika atau logic gates adalah proses pengolahan input bilangan biner dengan teori matematika boolean. Seperti yang kita ketahui, bilangan biner sendiri terdiri dari angka 1 dan 0. Gerbang logika memiliki fungsi untuk melakukan fungsi logika dasar untuk membentuk sirkuit digital yang terintegrasi. Kebanyakan logic gate menggunakan bilangan biner 0 atau 1 bisa juga disebut true atau false. Biasanya terdiri dari dua buah nilai input dan satu nilai output.
+
+Berdasarkan penjelasan sebelumnya, maka gerbang dasar AND, OR, NOT 2 input akan menghasilkan 16 fungsi yang ditunjukan pada tabel dibawah
+
+![image](https://user-images.githubusercontent.com/59218445/216824803-5de4387a-9d8d-4575-9d0f-522fb0563cf3.png)
+
 ## Macam-macam gerbang logika
 
 ### AND
@@ -69,5 +117,18 @@ Selain itu, terdapat beberapa aturan dasar yang patut dipahami pada materi ini. 
 ![image](https://user-images.githubusercontent.com/59218445/216821199-29a51f76-960a-4e36-bd62-eb080bfade71.png)
 
 
-## 
-## 
+## Contoh
+
+**Buatlah Tabel Kebenaran untuk fungsi logika pada titik C, D dan Q pada sirkuit berikut serta identifikasi gerbang logika tunggal yang dapat digunakan untuk mengganti seluruh rangkaian tersebut.**
+
+![image](https://user-images.githubusercontent.com/59218445/216824880-51d5af5d-4184-461c-bb4b-8e10a39aff91.png)
+
+Dari gambar rangkaian diatas dapat kita ketahui bawah terdapat 3 gerbang yaitu gerbang NAND 2-input, gerbang EX-OR 2-input dan terakhir gerbang EX-NOR 2-input pada bagian output. 
+
+Karena hanya ada 2 input ke sirkuit A dan B, maka ada 4 kemungkinan kombinasi input (22) yaitu : 0-0, 0-1, 1-0 dan 1-1. Berdasarkan kombinasi input tersebut maka akan dibuat tabel kebenaran
+
+![image](https://user-images.githubusercontent.com/59218445/216824896-b92876cd-30d4-4ebf-a049-e019c63fd800.png)
+
+Dari tabel kebenaran di atas, kolom C mewakili fungsi keluaran yang dihasilkan oleh gerbang NAND, sedangkan kolom D mewakili fungsi keluaran dari gerbang Ex-OR. Dari kedua ekspresi output ini kemudian menjadi kondisi input untuk gerbang Ex-NOR.
+
+Dapat dilihat dari tabel kebenaran bahwa output di Q akan bernilai 1 apabila salah satu dari dua input A atau B berada di logika 1. Satu-satunya tabel kebenaran yang memenuhi kondisi ini yaitu tabel kebenaran gerbang OR. Oleh karena itu, seluruh rangkaian di atas dapat diganti dengan gerbang OR 2 input.
