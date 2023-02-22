@@ -182,5 +182,14 @@ Redundant bits kemudian menjadi bit paritas (parity bit), paritas ini merupakan 
 * **Paritas Genap** -- Jumlah dari bit pada pesan adalah genap
 * **Paritas Ganjil** -- Jumlah dari bit pada pesan adalah ganjil
 
-Setiap redundant bit akan dihitung sebagai parity, tergantung dari posisi bitnya. 
+Langkah selanjutnya adalah menentukan bit-Hamming yang harus disisipkan ke dalam bit-bit data, dalam hal ini semua bit yang ditandai dengan huruf x adalah tempat posisi bit Humming yang seharus disisipkan. Dengan demikian data yang semula terdiri dari 4 bit data maka pada akhirnya jumlah bit adalah 7 bit
 
+![image](https://user-images.githubusercontent.com/59218445/220593403-883d8d85-ef50-4515-bb61-97545052fc33.png)
+
+![image](https://user-images.githubusercontent.com/59218445/220593489-2a9982df-eb25-4317-9e0f-51a381af3cfb.png)
+
+Setelah itu, bit-bit kemudian disisipkan ke dalam data, sehingga pesan tersebut menjadi
+ 
+![image](https://user-images.githubusercontent.com/59218445/220593641-7e0881d1-4ac6-443a-b165-543d4bee71df.png)
+
+Penjelasan dari Humming Code dapat dilihat pada link [berikut](http://users.cs.fiu.edu/~downeyt/cop3402/hamming.html)
