@@ -146,3 +146,41 @@ Berikut adalah truth table dari 1-bit Gray code hingga 4-bit Gray code
 | 14 | 1110 | 1001 |
 | 15 | 1111 | 1000 |
 
+## ASCII Code
+
+ASCII adalah singkatan dari American Standart Code for Information Interchange merupakan pengkodean karakter di dalam suatu komunikasi elektronik. Kode ASCII dapat digambarkan sebagai teks pada komputer, peralatan komunikasi dan perangkat lainnya. Kode ASCII merepresentasikan sebagai suatu nilai bilangan integer yang digunakan sebagai nilai pada suatu karakter seperti karakter huruf, angka, simbol, dan karakter lainnya yang tidak dapat dicetak seperti karakter khusus dan juga pengendali karakter seperti carriage return, tabulasi, dan DEL.
+
+Pada umumnya kode-kode ASCII ini merepresentasikan kode-kode untuk:
+
+* Angka (0, 1, 2, 3, 4, 5, 6, 7, 8, 9)
+* Huruf ( a – z, A – Z )
+* Simbol (&, ^, %, $ @ .)
+* Tombol ( Enter, Esc, Backspace, Space, Tab, Shift, Ctrl )
+* Karakter Grafis ( kode ASCII Standar nomor 128 s/d 255 )
+* Kode Komunikasi (ETX, STX, ENQ, ACK.)
+
+![Diagram](https://web.alfredstate.edu/faculty/weimandn/miscellaneous/ascii/ASCII%20Conversion%20Chart.gif)
+
+## Hamming Code
+
+Kode Hamming adalah kode yang mampu untuk mendeteksi sebanyak maksimal dua bit yang error secara bersamaan dan memperbaiki satu bit yang error. Kode awal akan diencode dengan menambahkan redundant bits pada pesan. Redundant bits sendiri merupakan bit biner tambahan yang ditambahkan secara eksternal ke dalam data bit yang asli untuk mencegah kerusakan terhadap data yang ditransfer dan juga digunakan untuk memperbaiki data asli. Redundant bits ini ditambahkan ke dalam pesan pada posisi yang spesifik. Ketika penerima menerima pesan ini, maka penerima akan menghitung kembali untuk mendeteksi perubahan atau error yang terjadi dan menemukan posisi bit yang error.
+
+Dalam melakukan encoding pesan menggunakan kode Hamming, maka langkah-langkah yang perlu diperhatikan adalah
+
+1. Menghitung banyaknya redundant bits
+
+Apabila sebuah pesan memiliki `m` bit data, maka banyaknya `r` redundant bit yang ditambahkan ke dalam sehingga menjadi `mr` srtidaknya adalah `m`+`r`+ 1. (`m`+`r`) sendiri menunjukkan lokasi dari error pada setiap (`m`+`r`) posisi bit dan 1 keadaan tambahan untuk memastikan tidak ada error yang terjadi. Dikarenakan bit sebanyak `r` menunjukkan 2<sup>2</sup>`r` keadaan, maka 2<sup>2</sup>`r` harus setidaknya sama dengan `m`+`r`+ 1. Maka, persamaan yang didapatkan adalah 2<sup>2</sup>`r` ≥ `m`+`r`+ 1
+
+2. Menentukan posisi redundant bits
+
+`r` redundant bits kemudian diposisikan pada indeks dari 2<sup>2</sup> (1,2,4,8,16,32,dst.), yang apabila dikombinasikan akan menjadi `r1`, `r2`, `r3`, `r4`, dan seterusnya
+
+3. Menghitung nilai pada setiap redundant bits 
+
+Redundant bits kemudian menjadi bit paritas (parity bit), paritas ini merupakan bit tambahan yang menunjukkan banyaknya bit 1 itu ganjil atau genap. Ada dua tipe paritas, yaitu:
+
+* **Paritas Genap** -- Jumlah dari bit pada pesan adalah genap
+* **Paritas Ganjil** -- Jumlah dari bit pada pesan adalah ganjil
+
+Setiap redundant bit akan dihitung sebagai parity, tergantung dari posisi bitnya. 
+
