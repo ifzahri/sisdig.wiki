@@ -6,8 +6,6 @@ Aljabar boolean adalah aljabar yang berhubungan dengan variabel biner dan operas
 
 ![image](https://user-images.githubusercontent.com/59218445/216821329-53af93d8-ad20-472d-a216-17afd0e2b46e.png)
 
-
-
 ### Sifat komutatif
 
 Sifat komutatif pada boolean dua variabel ialah `A+B = B+A` untuk penambahan dan `A.B = B.A` untuk pengalian.
@@ -80,6 +78,32 @@ its complement equals “1”"
   * Teori ini menyatakan bahwa komplemen dari hasil kali akan sama dengan hasil penjumlahan dari masing-masing komlemen. Teori ini melibatkan gerbang AND dan OR. Penulisan dalam bentuk fungsi matematisnya sebagai berikut. 
 
   ![image](https://user-images.githubusercontent.com/59218445/216825681-f59a2684-5a6e-4d91-9184-2e880587a84e.png)
+
+## Kanonis SOP & POS
+
+### SOP (Sum of Product)
+
+Prinsip Sum of Product adalah prinsip yang dapat digunakan untuk merancang
+sebuah rangkaian digital. Langkah-langkah dalam merealisasikan rangkaian digital adalah
+sebagai berikut:
+* Tentukan tabel kebenaran dari kasus yang akan dibuat rangkaiannya.
+* Tentukan persamaan aljabar dari tabel kebenaran dengan prinsip SUM of PRODUCT,
+setiap kombinasi masukan yang menghasilkan keluaran 1, akan bersesuaiaan dengan
+sebuah suku pada persamaan yang disusun.
+* Buat rangkaian yang mengimplementasikan persamaan tersebut. 
+
+![image](https://user-images.githubusercontent.com/59218445/221418539-1f56c3a9-936d-42ed-b2a1-b210b17a5278.png)
+
+Dengan menggunakan prinsip Sum of Product, kita dapat melihat untuk tabelkebenaran di atas, persamaan M akan mempunyai 4 suku, masing-masing suku bersesuaian dengan kombinasi di mana hasil M bernilai 1, dengan demikian kombinasi A=0, B=1, dan C=1 akan menghasilkan suku pertama, yaitu A'BC. Demikian untuk suku ke-2, suku ke-3, dan suku ke-4, maka diperoleh persamaan sebagai berikut.
+M = A'BC + AB'C + ABC' + ABC
+
+![image](https://user-images.githubusercontent.com/59218445/221418677-0f6140b9-4e1c-4198-bbfe-b607293ff505.png)
+
+Dalam bentuk POS (Product of Sum), yang dilihat adalah Y=0
+
+![image](https://user-images.githubusercontent.com/59218445/221418721-233cca2a-44bd-4008-b55f-6614cc5dd477.png)
+
+
 
 # Gerbang Logika
 
