@@ -73,10 +73,13 @@ its complement equals “1”"
 
 * **Teori de Morgan**
 
-  * Secara singkat, teori de Morgan berisi sebagai berikut
+  * Secara singkat, Teori ini menyatakan bahwa komplemen dari hasil penjumlahan akan sama dengan hasil perkalian dari masing-masing komplemen. Teori ini melibatkan gerbang OR dan AND. Penulisan dalam bentuk fungsi matematisnya sebagai berikut
 
-![image](https://user-images.githubusercontent.com/59218445/216825670-67422996-34a4-4caa-9219-bd0351f59d1a.png)
-![image](https://user-images.githubusercontent.com/59218445/216825681-f59a2684-5a6e-4d91-9184-2e880587a84e.png)
+  ![image](https://user-images.githubusercontent.com/59218445/216825670-67422996-34a4-4caa-9219-bd0351f59d1a.png)
+
+  * Teori ini menyatakan bahwa komplemen dari hasil kali akan sama dengan hasil penjumlahan dari masing-masing komlemen. Teori ini melibatkan gerbang AND dan OR. Penulisan dalam bentuk fungsi matematisnya sebagai berikut. 
+
+  ![image](https://user-images.githubusercontent.com/59218445/216825681-f59a2684-5a6e-4d91-9184-2e880587a84e.png)
 
 # Gerbang Logika
 
